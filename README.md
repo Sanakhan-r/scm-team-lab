@@ -23,3 +23,5 @@ This is our team project for learning GitHub and working together. We are learni
 
 ## Status
 - Milestone: Repository Setup - In Progress
+
+<--- Updated for Lab 10 -->
