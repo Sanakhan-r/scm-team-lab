@@ -12,3 +12,5 @@ I am Sana Khan, Team Lead of this project. I am learning GitHub and teamwork.
 ## My Role
 - I manage the repository setup.
 - I create Issues and organize work for the team.
+## Favourite Tool
+- VS Code
